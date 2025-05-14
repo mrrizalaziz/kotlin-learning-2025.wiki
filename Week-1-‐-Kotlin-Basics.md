@@ -18,3 +18,5 @@ Null safety (?, !!)
 Collections (List, Set, Map)
 
 Lambda expressions
+
+<pre> ```kotlin fun greet(name: String): String { return "Hello, $name!" } fun main() { val names = listOf("Rizal", "Jim", "Hanapi") for (name in names) { println(greet(name)) } } ``` </pre>
